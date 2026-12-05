@@ -2,8 +2,6 @@
 
 Barista Bean is a browser-based coffee ordering demo built with HTML, CSS, and JavaScript. Users can create an order by typing, using suggestion buttons, or speaking through their microphone.
 
-This project is a demonstration. It does not submit real orders or process payments.
-
 ## Requirements
 
 - Google Chrome or Microsoft Edge for voice features
